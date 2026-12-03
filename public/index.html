@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>NovaShop — Thoughtful gear for everyday work</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#/products"><span class="brand-mark">N</span> NovaShop</a>
+      <nav class="site-nav">
+        <a href="#/products">Shop</a>
+        <a href="#/cart" class="cart-link">Cart <span id="cart-count" class="pill">0</span></a>
+      </nav>
+    </header>
+    <main id="app" aria-live="polite"><p class="muted">Loading the store…</p></main>
+    <footer class="site-footer">
+      <span>NovaShop · a dependency-free demo storefront</span>
+      <span>Prices in USD · free shipping over $100</span>
+    </footer>
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>
