@@ -47,3 +47,14 @@ MIT
 <p align="center">
   <sub>⚡ Built as part of a portfolio of real-world projects across Full-Stack, AI/Data, Mobile, and Systems</sub>
 </p>
+
+## 🚀 How to Run
+
+### Start the Application
+npm start  # runs node src/server.js on port 3000
+
+### Seed/Initialize Data
+npm run seed  # creates data/novashop.db with 10 products
+
+### Run Tests
+npm test  # runs unit tests
